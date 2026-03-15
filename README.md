@@ -300,8 +300,3 @@ For issues or questions:
 - Check existing documentation
 - Review error messages carefully
 
----
-
-**Made with ❤️ by Your Team**
-
-Happy Voice Weaving! 🎤✨
