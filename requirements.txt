@@ -1,0 +1,7 @@
+python-dotenv
+requests
+google-generativeai
+deepgram-sdk
+streamlit
+flask
+flask-cors
